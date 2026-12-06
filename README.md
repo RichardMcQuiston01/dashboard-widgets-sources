@@ -1,4 +1,4 @@
-# Project Title
+# dashboard-widgets-sources
 
 - Author: [Richard McQuiston](mailto:richard.mcquiston01@gmail.com)
 - Website: https://richardmcquiston.com/
@@ -10,6 +10,8 @@
 | [Overview](#overview) | [Getting Started](#getting-started) | [Buy Me a Coffee](#buy-me-a-coffee) | [License](#license) | [Copyright](#copyright) |
 
 ## Overview
+
+Ready-made data transports (WebSocket, Server-Sent Events, HTTP polling) for @richardmcquiston01/dashboard-widgets-toolkit streams and providers.
 
 [Back to Top](#table-of-contents)
 
