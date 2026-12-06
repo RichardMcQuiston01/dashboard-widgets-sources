@@ -1,6 +1,6 @@
 {
   "name": "@richardmcquiston01/dashboard-widgets-sources",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Ready-made data transports for @richardmcquiston01/dashboard-widgets-toolkit: WebSocket, Server-Sent Events and HTTP polling streams, and a JSON-over-HTTP data source, with reconnect and backoff.",
   "keywords": [
     "dashboard",
